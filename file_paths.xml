@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only decrypted previews/exports created on demand live here; never the encrypted vault. -->
+    <cache-path name="exports" path="exports/" />
+    <cache-path name="previews" path="previews/" />
+</paths>
